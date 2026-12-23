@@ -147,7 +147,8 @@ A **KOS order** (Kill-On-Sight / Elimination order) allows members to directly k
 
 Apart from divisional KOS orders, there are two other types of KOS orders:
 
-- Cross KoS: This order only applies during official events, when a person is put on KoS for PBST they will be automatically on KoS for PET and vice versa, unless the KoS order is specifically removed for PET by a Lieutenant+. (TMS isn't subject of PBST/PET Cross-KoS)
+- Cross KoS: This order only applies during official events, when a person is put on KoS for PBST they will be automatically on KoS for PET and vice versa, unless the KoS order is specifically removed for PET by a Lieutenant+ (TMS isn't subject of PBST/PET Cross-KoS).
+
 
 - Global KOS: This order also only applies during official events, Global KOS means that said user will be on KOS for TMS, PBST, and PET. This KOS order is automatically placed on event blacklisted users.
 
