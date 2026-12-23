@@ -147,7 +147,7 @@ A **KOS order** (Kill-On-Sight / Elimination order) allows members to directly k
 
 Apart from divisional KOS orders, there are two other types of KOS orders:
 
-- Cross KOS: This order only applies during official events, when someone is put on KOS for PBST they will be automatically on KOS for PET and vice versa, unless the KOS order is specifically removed for PET by a Lieutenant+.
+- Cross KoS: This order only applies during official events, when a person is put on KoS for PBST they will be automatically on KoS for PET and vice versa, unless the KoS order is specifically removed for PET by a Lieutenant+. (TMS isn't subject of PBST/PET Cross-KoS)
 
 - Global KOS: This order also only applies during official events, Global KOS means that said user will be on KOS for TMS, PBST, and PET. This KOS order is automatically placed on event blacklisted users.
 
@@ -920,7 +920,7 @@ Feel free to read the PBST handbook to gain more information on what they do: [P
 
 [The Mayhem Syndicate](https://www.roblox.com/groups/4890641/The-Mayhem-Syndicate#!/about) is the raid group of PB and as such, will be a common enemy for any PET. Certain rules need to be followed when dealing with Syndicates, as well as when responding to their coordinated raids on PBCC.
 
-You may occasionally encounter the Syndicates at PET patrols. Unless they attack PET or set the cargo bays on fire, they will usually not be on PET KOS.
+You may occasionally encounter the Syndicates at PET patrols. Unless they attack PET, set the cargo bays on fire, or are otherwise put on KoS by a Lieutenant+, they are not on PET KoS and should not be attacked.
 
 Keep in mind that TMS will attack PET once the core reaches a temperature of 3000/-3000 (2000/-2000 during raids). TMS will be automatically on KOS once the core enters this critical state and will remain on KOS until the core is out of critical state 2000/-2000 (1000/-1000 during raids) unless specified otherwise by a Lieutenant+.
 
