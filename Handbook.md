@@ -50,7 +50,7 @@ PET, PBST, and TMS Leadership have agreed to prevent unfair advantages to the be
 
 3. Raid Blacklisted users are Global KOS to all sides.
 
-4. Attendees cannot fight and kill each other in the main spawn area, the Security room, the Syndicate hideout, the Emergency HQ, or the corridor connecting the PBCC main spawn and the PBCC Emergency HQ. The only exception to this rule is if you’re fighting someone and during the middle of it they decide to run to any of the mentioned areas to escape said fight, in which case you are free to kill them there.
+4. Attendees cannot fight and kill each other in the main spawn area, the Security room, the Syndicate hideout, the Emergency HQ, or the corridor connecting the PBCC main spawn and the PBCC Emergency HQ. The only exception to this rule is if you’re fighting someone and during the middle of it they decide to run to any of the mentioned areas to escape said fight, in which case you are free to kill them there. Attendees may also not attack people that are in the process of leaving said areas.
 
 5. To avoid team-killing and general confusion, on-duty PET may not color their hazmat red during raids or patrols.
    
